@@ -42,8 +42,10 @@ microphone:
     i2s_din_pin: GPIO23
     adc_type: external
     pdm: true
+    pdm_dsr: 16
     sample_rate: 16000
     correct_dc_offset: true
+    channel: stereo   
 
 speaker:
   - platform: i2s_audio
